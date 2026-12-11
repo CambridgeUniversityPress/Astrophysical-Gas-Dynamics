@@ -2,6 +2,8 @@
 
 Jupyter notebooks, python code, and selected data files and sources for the figures from *Astrophysical Gas Dynamics* by Barbara Ryden.
 
+[!["AGD Cover"](Misc/AGD_Cover_512.png?raw=true "Astrophysical Gas Dynamics")](https://www.cambridge.org/highereducation/books/astrophysical-gas-dynamics/5FB8C0A1784BC1DA60F33CE432D63D9A)
+
 ## Overview
 *Astrophysical Gas Dynamics* by Barbara S. Ryden is the fourth volume in *The Ohio State Astrophysics Series* of 
 textbooks published by Cambridge University Press.  The audience for this series is graduate students and upper-level undergraduates studying
@@ -66,10 +68,11 @@ DOI: coming soon
 BibTeX citation text ready to cut-and-paste. 
 ```
 @book{Ryden_2027,
-       author = {Ryden, Barbara},
-       title = {Astrophysical Gas Dynamics},
-       year = {2027},
-       doi = {10.1017/coming soon...}
+       place={Cambridge},
+       title={Astrophysical Gas Dynamics},
+       publisher={CUP},
+       author={Ryden, Barbara},
+       year={2027}
 }
 ```
 
