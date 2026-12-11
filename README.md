@@ -1,6 +1,7 @@
 # *Astrophysical Gas Dynamics*
 
-Jupyter notebooks, python code, and selected data files and sources for the figures from *Astrophysical Gas Dynamics* by Barbara Ryden.
+Jupyter notebooks, python code, and selected data files and sources for the figures from 
+[*Astrophysical Gas Dynamics*](https://www.cambridge.org/highereducation/books/astrophysical-gas-dynamics/5FB8C0A1784BC1DA60F33CE432D63D9A) by Barbara Ryden.
 
 [!["AGD Cover"](Misc/AGD_Cover_512.png?raw=true "Astrophysical Gas Dynamics")](https://www.cambridge.org/highereducation/books/astrophysical-gas-dynamics/5FB8C0A1784BC1DA60F33CE432D63D9A)
 
