@@ -24,8 +24,9 @@ was on `Anaconda`, but we migrated to `miniforge3` with later books in the serie
 
 Required packages are `numpy`, `scipy`, `pandas`, `matplotlib`, `pathlib` and `astropy`. `LaTeX` is required for math symbols in the notebooks.
 
-#### **Note**: Please update
-`matplotlib` to later than version 3.8 as we make use of some low-level features that required changes to the code 
+#### **Note**:
+
+Please update `matplotlib` to later than version 3.8 as we make use of some low-level features that required changes to the code 
 that are not backwards compatible with older versions.
 
 ## Downloads
